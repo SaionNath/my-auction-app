@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "player_image": "https://i.ibb.co.com/FqdR9cZ8/phil-salt.jpg",
+    "player_name": "Phil Salt",
+    "player_country": "England",
+    "playing_role": "Batsman",
+    "rating": 8.7,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": 1000000
+  },
+  {
+    "id": 2,
+    "player_image": "https://i.ibb.co.com/fzhX5d7v/Jos-Buttler.jpg",
+    "player_name": "Jos Buttler",
+    "player_country": "England",
+    "playing_role": "Wicketkeeper Batsman",
+    "rating": 9.2,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": 1300000
+  },
+  {
+    "id": 3,
+    "player_image": "https://i.ibb.co.com/8g2kPFrn/Nicholas-Pooran.jpg",
+    "player_name": "Nicholas Pooran",
+    "player_country": "West Indies",
+    "playing_role": "Wicketkeeper Batsman",
+    "rating": 8.8,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "N/A",
+    "price": 1100000
+  },
+  {
+    "id": 4,
+    "player_image": "https://i.ibb.co.com/chgmjQTF/Glenn-Maxwell.jpg",
+    "player_name": "Glenn Maxwell",
+    "player_country": "Australia",
+    "playing_role": "All-rounder",
+    "rating": 9.0,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": 1250000
+  },
+  {
+    "id": 5,
+    "player_image": "https://i.ibb.co.com/cKZ3Z7hq/Andre-Russell.jpg",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "playing_role": "All-rounder",
+    "rating": 8.9,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast-medium",
+    "price": 1250000
+  },
+  {
+    "id": 6,
+    "player_image": "https://i.ibb.co.com/ZtLvj8f/Romario-Shepherd.jpg",
+    "player_name": "Romario Shepherd",
+    "player_country": "West Indies",
+    "playing_role": "All-rounder",
+    "rating": 8.5,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium-fast",
+    "price": 950000
+  },
+  {
+    "id": 7,
+    "player_image": "https://i.ibb.co.com/5hm73xkR/Liam-Livingstone.jpg",
+    "player_name": "Liam Livingstone",
+    "player_country": "England",
+    "playing_role": "All-rounder",
+    "rating": 8.8,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm leg spin / offbreak",
+    "price": 1150000
+  },
+  {
+    "id": 8,
+    "player_image": "https://i.ibb.co.com/zTgdnKPp/Mitchell-Starc.jpg",
+    "player_name": "Mitchell Starc",
+    "player_country": "Australia",
+    "playing_role": "Bowler",
+    "rating": 8.9,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast",
+    "price": 1150000
+  },
+  {
+    "id": 9,
+    "player_image": "https://i.ibb.co.com/zHNQ1gYH/Rashid-Khan.jpg",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "playing_role": "Bowler",
+    "rating": 9.3,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm leg spin",
+    "price": 1200000
+  },
+  {
+    "id": 10,
+    "player_image": "https://i.ibb.co.com/mrLswc4W/Trent-Boult.jpg",
+    "player_name": "Trent Boult",
+    "player_country": "New Zealand",
+    "playing_role": "Bowler",
+    "rating": 8.7,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Left-arm fast-medium",
+    "price": 1050000
+  },
+  {
+    "id": 11,
+    "player_image": "https://i.ibb.co.com/Lqp9v64/Shaheen-Afridi.jpg",
+    "player_name": "Shaheen Afridi",
+    "player_country": "Pakistan",
+    "playing_role": "Bowler",
+    "rating": 9.1,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast",
+    "price": 1300000
+  },
+  {
+    "id": 12,
+    "player_image": "https://i.ibb.co.com/fYKCYVVg/Mujeeb-Ur-Rahman.jpg",
+    "player_name": "Mujeeb Ur Rahman",
+    "player_country": "Afghanistan",
+    "playing_role": "Bowler",
+    "rating": 8.6,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": 950000
+  }
+]
